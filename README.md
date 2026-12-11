@@ -12,7 +12,7 @@ An existing one-page car gallery upgraded with a custom JavaScript lightbox. The
 - [Published gallery URL](https://tibibari84-coder.github.io/HTML-and-CSS-Projects/One-Page%20Website/one_page_website.html)
 
 ### Portfolio Website
-A responsive personal coursework portfolio built with HTML, CSS and vanilla JavaScript. JavaScript handles mobile navigation, form validation, local message preparation and clipboard copying. The contact form is a demonstration and does not send email.
+A responsive personal coursework portfolio built with HTML, CSS and vanilla JavaScript. JavaScript handles mobile navigation, form validation, local message preparation, clipboard copying, and live project search/filtering. The contact form is a demonstration and does not send email.
 
 - [Portfolio source files](https://github.com/tibibari84-coder/HTML-and-CSS-Projects/tree/main/Portfolio-Website)
 - [JavaScript source](https://github.com/tibibari84-coder/HTML-and-CSS-Projects/blob/main/Portfolio-Website/js/main.js)
@@ -20,6 +20,6 @@ A responsive personal coursework portfolio built with HTML, CSS and vanilla Java
 
 ## Review and testing
 
-Open the portfolio in a browser and check the mobile navigation, invalid and valid form submissions, and copy button. Open the gallery and check image navigation, Escape, and keyboard focus.
+Open the portfolio in a browser and check the mobile navigation, project search (including an empty result), invalid and valid form submissions, and copy button. Open the gallery and check image navigation, Escape, and keyboard focus.
 
 The source links above point to the original coursework repository. Additional course exercises should be listed here once their source files are located.
